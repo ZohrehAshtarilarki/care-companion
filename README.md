@@ -13,7 +13,7 @@ It was built by Team 4 for CS 160 Software Engineering at San José State Univer
 - Send a message to the care team.
 - Watch for emergencies. If the user says something like "I have chest pain", the assistant tells them to call 911 before doing anything else.
 - Let a family caregiver set up the account, choose what they're allowed to see, and connect the older adult's device with a one-time pairing code.
-- Give support staff a queue of help requests.
+- Let support staff see help requests in a queue and mark them as taken or resolved. (Replying to the user isn't built yet.)
 
 Every action that changes something (booking, cancelling, refilling, sending a message) goes through the same steps: the assistant proposes it, the user reviews it, the user confirms, and only then does it run.
 
