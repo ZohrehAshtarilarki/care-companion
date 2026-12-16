@@ -41,6 +41,8 @@ Once both are running, open http://localhost:5173. The API docs are at http://12
 - `Dev/Backend`: FastAPI app, database migrations, seed scripts, and tests
 - `Dev/Frontend`: React app and end-to-end tests
 - `Sprints`: sprint reports and diagrams
+- `docs`: architecture, API and requirements specs, and the product backlog (see [docs/README.md](docs/README.md))
+- `assets`: app screenshots, voice samples, and sounds
 - `plan.md`: the team's project plan (scope, architecture, data model, API design, and decisions)
 - `DEMO_GUIDE.md`: steps for the class demo
 
